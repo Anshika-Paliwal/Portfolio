@@ -10,11 +10,11 @@ import { AiOutlineMedium } from "react-icons/ai";
 const Contact = () => {
   return (
     <>
-      <div className="p-6 lg:mt-10 lg:pt-6">
-        <p className="m-4 pt-6 lg:pt-10 font-bold tracking-wide text-3xl md:text-3xl lg:text-4xl text-rose-600 text-center">
-          CONTACT
-        </p>
-        <p className="m-4 font-bold tracking-wide text-xl md:text-2xl lg:text-2xl text-gray-800 text-center">
+      <div className="bg-zinc-950 p-6 lg:mt-10 lg:pt-6">
+        <p className="m-4 lg:pt-10 font-elite tracking-wide text-3xl md:text-3xl lg:text-4xl text-white text-left font-semibold">
+              contact.
+            </p>
+        <p className="font-didact m-4 font-bold tracking-wide text-xl md:text-2xl lg:text-2xl text-gray-800 text-center">
           Let's Talk! 🙂
         </p>
       </div>
@@ -109,7 +109,7 @@ const Contact = () => {
       </div>
       <div className="pt-2 lg:pt-2 font-semibold bg-rose-100 flex justify-center items-center h-10 pb-14">
         <h1 className="text-md">
-          &#169; <span className="mr-1.5">2023</span>
+          &#169; <span className="mr-1.5">2026</span>
           Made with
           <BsFillSuitHeartFill className="m-2 inline text-2xl text-red-600 animate-pulse" />
           by

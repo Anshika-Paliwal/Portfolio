@@ -1,6 +1,4 @@
 import "./App.css";
-import React from "react";
-import AnimatedCursor from "react-animated-cursor";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import About from "./components/About";
@@ -13,7 +11,6 @@ const App = () => {
   return (
     <>
       <Navbar />
-      <AnimatedCursor />
       <section id="home">
         <Hero />
       </section>
@@ -23,11 +20,11 @@ const App = () => {
       <section id="projects">
         <Projects />
       </section>
-      <section id="skills">
-        <Skills />
-      </section>
       <section id="experience">
         <Experience />
+      </section>
+      <section id="skills">
+        <Skills />
       </section>
       <section id="contact">
         <Contact />

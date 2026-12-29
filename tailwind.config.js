@@ -12,6 +12,10 @@ module.exports = {
           'instagram-pink': '#E4405F',
           'medium-black': '#121212',
         },
+        fontFamily: {
+        didact: ['Didact Gothic', 'sans-serif'],
+        elite: ['Special Elite', 'monospace'],
+      },
       },
     },
     plugins: [],
